@@ -1,0 +1,17 @@
+/* Compilado de main.scss */
+html, body{height:100%}
+body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#222}
+.navbar-offset{height:70px}
+.hero__inner{border-left:.4rem solid #0d6efd;background:#f8f9fa}
+.feature-card,.service-card{border:none;border-radius:.5rem;overflow:hidden}
+.navbar .navbar-brand{letter-spacing:.2px}
+.navbar .nav-link.active{font-weight:600}
+.util--shadow{box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.util--rounded{border-radius:.5rem}
+@media (max-width:576px){.navbar-offset{height:64px}}
+
+/* Se agregó despues de la compilacion para ajustar altura del carrusel*/
+#heroCarousel .carousel-item img {
+  height: 400px; 
+  object-fit: cover;
+}

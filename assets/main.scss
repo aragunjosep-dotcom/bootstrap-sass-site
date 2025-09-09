@@ -1,0 +1,67 @@
+/* =========================================================
+   Proyecto: Bootstrap + Sass
+   Archivo: assets/scss/main.scss
+   Autor: Jose Antonio
+   Descripción: Variables, helpers, y estilos propios.
+   ========================================================= */
+
+/* Variables (tokens) */
+$brand-primary: #0d6efd; // Bootstrap primary por defecto
+$brand-dark:    #0b2447;
+$brand-light:   #f8f9fa;
+$text-color:    #222;
+$radius:        .5rem;
+
+/* Tipografías y tamaños */
+$font-base:     'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+$fs-lead:       1.125rem;
+
+/* Placeholder para herencia */
+%card-base {
+  border: none;
+  border-radius: $radius;
+  overflow: hidden;
+}
+
+/* Reset suave extra */
+html, body { height: 100%; }
+body {
+  font-family: $font-base;
+  color: $text-color;
+}
+
+/* Compensación navbar fija */
+.navbar-offset {
+  height: 70px; // aprox. alto de la navbar en desktop
+}
+
+/* Hero “jumbotron” propio */
+.hero {
+  &__inner {
+    border-left: .4rem solid $brand-primary;
+    background: $brand-light;
+  }
+}
+
+/* Cards reutilizando herencia */
+.feature-card { @extend %card-base; }
+.service-card { @extend %card-base; }
+
+/* Ajustes menores a navbar */
+.navbar {
+  .navbar-brand { letter-spacing: .2px; }
+  .nav-link {
+    &.active { font-weight: 600; }
+  }
+}
+
+/* Utilidades pequeñas con anidación */
+.util {
+  &--shadow { box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+  &--rounded { border-radius: $radius; }
+}
+
+/* Responsive específico opcional */
+@media (max-width: 576px) {
+  .navbar-offset { height: 64px; }
+}
